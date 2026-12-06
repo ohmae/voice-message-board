@@ -137,10 +137,10 @@ com.google.android.play:app-update-ktx:2.1.0
 com.google.android.play:app-update:2.1.0
 com.google.android.play:core-common:2.0.3
 com.google.code.findbugs:jsr305:3.0.2
-com.google.dagger:dagger-lint-aar:2.60.1
-com.google.dagger:dagger:2.60.1
-com.google.dagger:hilt-android:2.60.1
-com.google.dagger:hilt-core:2.60.1
+com.google.dagger:dagger-lint-aar:2.61
+com.google.dagger:dagger:2.61
+com.google.dagger:hilt-android:2.61
+com.google.dagger:hilt-core:2.61
 com.google.errorprone:error_prone_annotations:2.15.0
 com.google.guava:listenablefuture:1.0
 com.squareup.okio:okio-jvm:3.17.0
