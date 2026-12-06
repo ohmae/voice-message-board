@@ -95,6 +95,7 @@ dependencies {
 
     implementation(libs.hiltAndroid)
     ksp(libs.hiltAndroidCompiler)
+    ksp(libs.kotlinMetadataJvm)
 
     implementation(platform(libs.androidxComposeBom))
     implementation(libs.androidxActivityCompose)
